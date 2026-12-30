@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.toptv" name="TOP TV" version="1.1.6" provider-name="Zoltan Orosz">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="plugin.video.youtube" version="6.8.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="hu_HU">TOP TV zenecsatornak</summary>
+        <description lang="hu_HU">Szemelyes online zenecsatornak: TOP TV Hungarian Music Channel, Kids, Vintage, Dance, Rock. A klipeket a YouTube kiegeszito jatsza a sajat lejatszasi listakrol.</description>
+        <platform>all</platform>
+        <license>GPL-3.0</license>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+<addon id="repository.toptv" name="TOP TV Repository" version="1.0.0" provider-name="Zoltan Orosz">
+    <extension point="xbmc.addon.repository" name="TOP TV Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/zoltan1982/toptv/main/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/zoltan1982/toptv/main/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/zoltan1982/toptv/main/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="hu_HU">TOP TV automatikus frissites</summary>
+        <description lang="hu_HU">A TOP TV Kodi kiegészítő automatikus frissítései.</description>
+        <platform>all</platform>
+        <license>GPL-3.0</license>
+        <assets><icon>icon.png</icon></assets>
+    </extension>
+</addon>
+</addons>
