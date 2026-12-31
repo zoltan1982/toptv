@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "A klipek közti ident mostantól néma, csak logóvillanás. Vintage 384 klip, felirat soha nem kapcsol be."
+  "notes": "TOP Rock saját ident: zenés nyitóident a Rock csatornán, néma logo a klipek között. Vintage 384 klip."
 }
