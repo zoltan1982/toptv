@@ -1,0 +1,6 @@
+{
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
+  "notes": "Frissítés-ellenőrzés: az app induláskor észreveszi az új verziót, és egy koppintással frissíthető. Szilveszteri BÚÉK logók, gyors klipváltás előtöltéssel."
+}
