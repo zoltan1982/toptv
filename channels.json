@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "channels": [
   {
    "id": "hmc",
@@ -377,14 +377,6 @@
      "title": "Republic - Szállj El Kismadár"
     },
     {
-     "id": "8K6z8ZkT3E8",
-     "title": "Edda - Éjjel érkezem"
-    },
-    {
-     "id": "qbc2qqbdVxA",
-     "title": "EDDA-Gyere őrült"
-    },
-    {
      "id": "TLGWQfK-6DY",
      "title": "RUN DMC, Jason Nevins - It's Like That (Official HD Video)"
     },
@@ -411,10 +403,6 @@
     {
      "id": "4B_UYYPb-Gk",
      "title": "RUN DMC - Walk This Way (Official HD Video) ft. Aerosmith"
-    },
-    {
-     "id": "j6SSTMpIRFI",
-     "title": "Tiësto vs. Diplo ft. Busta Rhymes - C'mon (Catch 'Em By Surprise)"
     },
     {
      "id": "FenKVtzRr0I",
@@ -493,10 +481,6 @@
      "title": "La Bamba | Playing For Change | Song Around The World"
     },
     {
-     "id": "JCgUw8M1wE4",
-     "title": "Gigi D’Agostino – I’ll Fly With You (Bass Surrender Rework) #basssurrender   #rework  #hardstyle"
-    },
-    {
      "id": "iHDZ44gsLFA",
      "title": "Neoton Família - Nyár van (VortexMusic Hardstyle Remix) 2026 🔥"
     },
@@ -509,10 +493,6 @@
      "title": "Enigma - The Rivers Of Belief - 4K (UHD) 3840x2160 Video"
     },
     {
-     "id": "b4cNuqNHzUA",
-     "title": "Kaoma - Lambada 2.0 (ENNEM Afro House Remix)"
-    },
-    {
      "id": "t6iEGJ_3itU",
      "title": "Kerozin feat. Abaházi Csaba (ex-SingSing) - Halál a májra! (club mix 2001 - official video) HD"
     },
@@ -521,28 +501,12 @@
      "title": "Vanessa Paradis  -  Be My Baby (Moreno J Remix)"
     },
     {
-     "id": "FtittQ58LIU",
-     "title": "cserihanna - BÁCSI (Official Music Video)"
-    },
-    {
      "id": "qy7Hx5c4hSE",
      "title": "Enya - Only Time (CYRIL Remix)"
     },
     {
-     "id": "fi7U24itRaQ",
-     "title": "Billx & Vandal - Rolling Paper Hard edit free remix (Official video)"
-    },
-    {
-     "id": "hUXc3NYxgrE",
-     "title": "Billx feat. Anna Timofei - I can't stand"
-    },
-    {
      "id": "d3RikL1Sg9A",
      "title": "Splash - Húzz magadhoz ha fázol  ( Official Music Video )"
-    },
-    {
-     "id": "zpGJT6AAvAM",
-     "title": "Wild Bill & Moonshine Jed - AC/DC's Thunderstruck -  REMIX /cover - Steve'n'Seagulls Inspiration"
     },
     {
      "id": "avDc2qdU8hA",
@@ -633,10 +597,6 @@
      "title": "Nirvana - Smells Like Teen Spirit (Official Music Video)"
     },
     {
-     "id": "59H3_8oCqic",
-     "title": "Ava Max - Wet, Hot American Dream (Official Music Video)"
-    },
-    {
      "id": "deKikbdUcE4",
      "title": "Ámokfutók - Bad Man"
     },
@@ -665,52 +625,8 @@
      "title": "Ariana Grande - Into You (Official Video)"
     },
     {
-     "id": "B3M2trxQVH4",
-     "title": "AronChupa, Flamingoz - Coco Song [Official Music Video]"
-    },
-    {
-     "id": "6bYEtcwDhU8",
-     "title": "Little Sis Nora - MDMA [Official Music Video]"
-    },
-    {
      "id": "jKcBZlPHC3o",
      "title": "Dan Balan - Numa Numa 2 (feat. Marley Waters) / 恋のマイアヒ2018"
-    },
-    {
-     "id": "ofmzX1nI7SE",
-     "title": "Timmy Trumpet & Savage - Freaks (Official Music Video)"
-    },
-    {
-     "id": "8JnfIa84TnU",
-     "title": "Clean Bandit - Solo (feat. Demi Lovato) [Official Video]"
-    },
-    {
-     "id": "89S-RbszwJE",
-     "title": "Ava Max - Who's Laughing Now [Official Music Video]"
-    },
-    {
-     "id": "jH1RNk8954Q",
-     "title": "Ava Max - Kings & Queens [Official Music Video]"
-    },
-    {
-     "id": "xUVz4nRmxn4",
-     "title": "Galantis - No Money (Official Video)"
-    },
-    {
-     "id": "Ejdx6_hYTiY",
-     "title": "Pitbull - Get Ready ft. Blake Shelton"
-    },
-    {
-     "id": "e1kwr-C78mI",
-     "title": "Timmy Trumpet & Vitas – The King (Official Music Video)"
-    },
-    {
-     "id": "NbHYXCBvZao",
-     "title": "Pitbull - 3 to Tango (Official Video)"
-    },
-    {
-     "id": "cDZ0JfQ_UiM",
-     "title": "Le Shuuk - Goodbye (feat. Xillions) [Official Music Video]"
     },
     {
      "id": "bvC_0foemLY",
@@ -741,24 +657,8 @@
      "title": "Ummet Ozcan - Seesaw (Official Music Video)"
     },
     {
-     "id": "yUOK8TrlEI8",
-     "title": "Timmy Trumpet - Cardio (Official Music Video)"
-    },
-    {
-     "id": "gQMnS1SofWM",
-     "title": "Steve Aoki & Delia | The Last Bella Ciao || Netflix"
-    },
-    {
-     "id": "AbIAqCZzQU4",
-     "title": "Jerome - Break The Silence (Official Video 4K)"
-    },
-    {
      "id": "E9h3W_1-se4",
      "title": "Eruption-Kovács Kati -  One Way Ticket-Menetjegy (DJ Dali Remix)"
-    },
-    {
-     "id": "Wkg7rvJz3RM",
-     "title": "Toto Cutugno vs Happy Gang - L'italiano-Sokáig voltam távol /Dj.Dali remix/"
     },
     {
      "id": "2C0pV5OOhvE",
@@ -771,10 +671,6 @@
     {
      "id": "qiaOQ0RWmKw",
      "title": "Fun Factory - I Wanna Be With You (1995) - OFFICIAL MUSIC VIDEO [HQ]"
-    },
-    {
-     "id": "726RiXWujVY",
-     "title": "PIXA VS DORINA - BULI BULI (PIXA REMIX)"
     },
     {
      "id": "oMJKDZhL0Y0",
@@ -877,10 +773,6 @@
      "title": "Kft - Afrika"
     },
     {
-     "id": "njEkyDmyr1s",
-     "title": "Delhusa Gjon - Nika Se Perimeno"
-    },
-    {
      "id": "b3wfofHBgQ8",
      "title": "Shygys-Hello"
     },
@@ -969,16 +861,8 @@
      "title": "Ámokfutók - Meghalok egy csókodért"
     },
     {
-     "id": "wJ2LgQis2s4",
-     "title": "He Varj (DJ Dezi Remix)"
-    },
-    {
      "id": "HOF3PYjKxm0",
      "title": "VALMAR ft. Szikora Robi - Úristen"
-    },
-    {
-     "id": "qLPFycQzj2k",
-     "title": "R-GO - Létezem"
     },
     {
      "id": "OPrMWm_o3gY",
@@ -1673,10 +1557,6 @@
      "title": "Neoton Familia (Newton Family) - Santa Maria (MC BUBU Remix Klip)"
     },
     {
-     "id": "kJbBdNpMPco",
-     "title": "[Private video]"
-    },
-    {
      "id": "wwnnBa051Kc",
      "title": "Irigy Hónaljmirigy: JÓISTEN (Valmar Úristen paródia)"
     },
@@ -1711,10 +1591,6 @@
     {
      "id": "7QA9NYkFw-A",
      "title": "venus - kockahas"
-    },
-    {
-     "id": "xncyDs1C8qY",
-     "title": "[Private video]"
     },
     {
      "id": "RUGYe5TzPBg",
@@ -1807,6 +1683,170 @@
     {
      "id": "uqQiIr8LYiU",
      "title": "Marcellina | Sexy Lady (Original Hivatalos videóklip) 1989"
+    },
+    {
+     "id": "A_MjCqQoLLA",
+     "title": "The Beatles - The Beatles - Hey Jude (Official Music Video) [Remastered 2015]"
+    },
+    {
+     "id": "xFrGuyw1V8s",
+     "title": "ABBA - Dancing Queen (Official Music Video)"
+    },
+    {
+     "id": "qMoyU0_W4Qk",
+     "title": "Szulák Andrea - Shoop-Shoop dal (remastered)"
+    },
+    {
+     "id": "wTkfK2g4pKI",
+     "title": "Pet Shop Boys - Heart"
+    },
+    {
+     "id": "LNBjMRvOB5M",
+     "title": "Pet Shop Boys - Go West (Official Video) [HD REMASTERED]"
+    },
+    {
+     "id": "2klQ8fGXAnA",
+     "title": "Sub Bass Monster - Négy ütem"
+    },
+    {
+     "id": "djV11Xbc914",
+     "title": "a-ha - Take On Me (Official Video) [4K]"
+    },
+    {
+     "id": "6hzrDeceEKc",
+     "title": "Oasis - Wonderwall (Official Video)"
+    },
+    {
+     "id": "u1xrNaTO1bI",
+     "title": "Depeche Mode - Personal Jesus (Official Video)"
+    },
+    {
+     "id": "aGSKrC7dGcY",
+     "title": "Depeche Mode - Enjoy the Silence (Official Video)"
+    },
+    {
+     "id": "NKMtZm2YuBE",
+     "title": "Puff Daddy [feat. Faith Evans & 112] - I'll Be Missing You (Official Music Video)"
+    },
+    {
+     "id": "0-EF60neguk",
+     "title": "Sinéad O'Connor - Nothing Compares 2 U (Official Music Video) [HD]"
+    },
+    {
+     "id": "8AHCfZTRGiI",
+     "title": "Johnny Cash - Hurt"
+    },
+    {
+     "id": "UtvmTu4zAMg",
+     "title": "Fine Young Cannibals - She Drives Me Crazy (Official Video)"
+    },
+    {
+     "id": "6oqJ0JpMj6I",
+     "title": "Edwyn Collins - A Girl Like You (Official Video)"
+    },
+    {
+     "id": "5rOiW_xY-kc",
+     "title": "R.E.M. - Everybody Hurts (Official HD Music Video)"
+    },
+    {
+     "id": "XEjLoHdbVeE",
+     "title": "ABBA - Gimme! Gimme! Gimme! (A Man After Midnight)"
+    },
+    {
+     "id": "dQw4w9WgXcQ",
+     "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)"
+    },
+    {
+     "id": "79fzeNUqQbQ",
+     "title": "Madonna - Like A Prayer (Official Video)"
+    },
+    {
+     "id": "ik2YF05iX2w",
+     "title": "Pet Shop Boys - Domino Dancing (Official Video) [HD REMASTERED]"
+    },
+    {
+     "id": "GJ7JP6tkz-M",
+     "title": "Modern Hungária - Karácsony éjjelén (Remastered)"
+    },
+    {
+     "id": "aahViYznVTQ",
+     "title": "Jermaine Jackson, Pia Zadora - When the Rain Begins to Fall (Official Video)"
+    },
+    {
+     "id": "RP0_8J7uxhs",
+     "title": "Laura Branigan - Self Control (Official Music Video)"
+    },
+    {
+     "id": "5D0TV-F4RFg",
+     "title": "Blümchen - Nur Geträumt (1997)(HD Remastered)"
+    },
+    {
+     "id": "aeoNpwAvbME",
+     "title": "Zoltán Erika & Kiki - Nekem Férfi Kell ! (You Are The One That I Want)"
+    },
+    {
+     "id": "NDA2lRGGF9M",
+     "title": "Bubble Gum - Nem adlak kölcsön (Remastered)"
+    },
+    {
+     "id": "59LA9i_QQy0",
+     "title": "Cosmic Gate - The Truth"
+    },
+    {
+     "id": "S1PUzMuRQhk",
+     "title": "Első Emelet - A film forog tovább"
+    },
+    {
+     "id": "6JrrSqIwmPM",
+     "title": "Unisex - Szebb holnap..."
+    },
+    {
+     "id": "kKqsV3t94PY",
+     "title": "Paradisio Ft M.Garcia & Dj Patrick Samoy « BAILANDO » 1996 Take One (Official 4K Video)"
+    },
+    {
+     "id": "QzLVVmBFnjk",
+     "title": "Soho Party - Az éjjel soha nem ér véget (Remastered)"
+    },
+    {
+     "id": "cXTqT2KZuPI",
+     "title": "Paffendorf - Be Cool (Official)"
+    },
+    {
+     "id": "oud_YqaeX54",
+     "title": "Bon-Bon - Holnaptól"
+    },
+    {
+     "id": "1_C0t1ljIV4",
+     "title": "The Beach Boys-Surfin' Safari Video Clip (HD HQ 1962)"
+    },
+    {
+     "id": "juC34WqytdI",
+     "title": "Magneoton Sztárok – Ha Elmúlik Karácsony"
+    },
+    {
+     "id": "tTmWBaVi19o",
+     "title": "Hip Hop Boyz - Nem Az A Tét (Remastered)"
+    },
+    {
+     "id": "VxyfAIac6WY",
+     "title": "Zoltán Erika - Madonna (Remastered)"
+    },
+    {
+     "id": "6NvZOaFcQO4",
+     "title": "Alvajárók – Crazy Dance (Remastered)"
+    },
+    {
+     "id": "1TO48Cnl66w",
+     "title": "Dido - Thank You (Official Video)"
+    },
+    {
+     "id": "VN86myHUNi8",
+     "title": "Bubble Gum - Aj Aj Aja (Remastered)"
+    },
+    {
+     "id": "GuvmUUYZLBY",
+     "title": "Vénusz – Régi Nyár (Remastered)"
     }
    ]
   },
