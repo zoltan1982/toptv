@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
+  "versionCode": 8,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "TOP Rock saját ident: zenés nyitóident a Rock csatornán, néma logo a klipek között. Vintage 384 klip."
+  "notes": "Rock ident uj hanggal: pengeto-kaparas metal akkordokkal. Javitas: a hosszu ident hangja nem ragad be nemara."
 }
