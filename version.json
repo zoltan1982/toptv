@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Új csatorna-playlistek: TOP TV Kids (48 gyerekklip), TOP TV Dance (EuroDance+Techno, 24 klip), TOP TV Rock (Classic Rock+magyarock, 35 klip). BÚÉK logók, gyors klipváltás előtöltéssel."
+  "notes": "A klipek közti ident mostantól néma, csak logóvillanás. Vintage 384 klip, felirat soha nem kapcsol be."
 }
