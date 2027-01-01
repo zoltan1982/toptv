@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.toptv" name="TOP TV" version="1.2.11" provider-name="Zoltan Orosz">
+<addon id="plugin.video.toptv" name="TOP TV" version="1.2.12" provider-name="Zoltan Orosz">
     <requires>
         <import addon="xbmc.python" version="3.0.0"/>
         <import addon="plugin.video.youtube" version="6.8.0"/>
