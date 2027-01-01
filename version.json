@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.2",
+  "versionCode": 24,
+  "versionName": "1.2.3",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Kivansagmusor: animalt musorvezeto, kert klip lejatszasa futo bannerrel."
+  "notes": "TV taviranyito: fel/le nyillal elerheto a Frissites es Kivansagmusor gomb."
 }
