@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.1.8",
+  "versionCode": 20,
+  "versionName": "1.1.9",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Kivansagmusor: jovahagyott jókivansagok a klipek kozott a focsatornan."
+  "notes": "DJ cica musorvezeto a kivansagmusorban."
 }
