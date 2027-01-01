@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.9",
+  "versionCode": 21,
+  "versionName": "1.2.0",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "DJ cica musorvezeto a kivansagmusorban."
+  "notes": "Kivansagmusor gomb a musorvezeto avatarjaval."
 }
