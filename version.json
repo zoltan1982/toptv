@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.2.0",
+  "versionCode": 22,
+  "versionName": "1.2.1",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Kivansagmusor gomb a musorvezeto avatarjaval."
+  "notes": "Kivansag mar 2 klip utan megjelenik a focsatornan."
 }
