@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.2.4",
+  "versionCode": 26,
+  "versionName": "1.2.5",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Anamalt musorvezeto beszel es bakelitet tesz fel a kivansag elott."
+  "notes": "Musorvezeto felolvassa a kivansagot."
 }
