@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.5",
+  "versionCode": 17,
+  "versionName": "1.1.6",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Az app indulaskor kozvetlenul a YouTube-rol kerdezi le a listakat."
+  "notes": "Fooldal: Hungarian Music Channel felirat a nagy logo alatt, focstorna neve TOP TV."
 }
