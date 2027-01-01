@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.3",
+  "versionCode": 25,
+  "versionName": "1.2.4",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "TV taviranyito: fel/le nyillal elerheto a Frissites es Kivansagmusor gomb."
+  "notes": "Anamalt musorvezeto beszel es bakelitet tesz fel a kivansag elott."
 }
