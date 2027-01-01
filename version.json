@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Javitas: az ident megbizhatoan elindul (nem marad szurke lejatszas-ikon). A klipek kozti rovid ident nema, a nyito ident hangos."
+  "notes": "Fooldal mobilon allo, TV-n fekvo; lejatszas mobilon fekvo teljes kepernyon. Kevesebb YouTube-felulet a klipek alatt."
 }
