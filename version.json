@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Rock ident uj hanggal: pengeto-kaparas metal akkordokkal. Javitas: a hosszu ident hangja nem ragad be nemara."
+  "notes": "Javitas: az ident megbizhatoan elindul (nem marad szurke lejatszas-ikon). A klipek kozti rovid ident nema, a nyito ident hangos."
 }
