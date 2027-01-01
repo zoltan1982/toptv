@@ -1,1 +1,12 @@
-{"wishes":[{"from":"Kis pista","to":"Marcsinak","message":"Vigyázz magadra","song":"Tóth Tünde bármi"}]}
+{
+  "wishes": [
+    {
+      "from": "Kis pista",
+      "to": "Marcsinak",
+      "message": "Vigyázz magadra",
+      "song": "Tóth Tünde bármi",
+      "videoId": "ZxfmsnE7Vv8",
+      "videoTitle": "Tóth Tünde - S.O.S Szerelem (Official Music Video)"
+    }
+  ]
+}
