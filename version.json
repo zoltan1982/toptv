@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.4",
+  "versionCode": 16,
+  "versionName": "1.1.5",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Eredeti ikon visszaallitva. Ident inditasi javitas."
+  "notes": "Az app indulaskor kozvetlenul a YouTube-rol kerdezi le a listakat."
 }
