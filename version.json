@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.3.3",
+  "versionCode": 35,
+  "versionName": "1.3.4",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Gorilla ident termeszetes hangokkal."
+  "notes": "Kivansag normal mod, gyorsabb klipbetoltes."
 }
