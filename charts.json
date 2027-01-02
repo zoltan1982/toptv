@@ -1,0 +1,665 @@
+{
+  "week": "2026. 52. hét (2026. 12. 18. - 2026. 12. 24.)",
+  "source": "slagerlistak.hu (MAHASZ) Single Top 40 és Dance Top 40, 2026. 52. hét",
+  "single": [
+    {
+      "rank": 1,
+      "artist": "Wham!",
+      "title": "Last Christmas",
+      "videoId": "E8gmARGvPlI",
+      "videoTitle": "Wham! - Last Christmas (Official Video)",
+      "channel": "WHAM!"
+    },
+    {
+      "rank": 2,
+      "artist": "Manuel",
+      "title": "Celica",
+      "videoId": "ccwpcqCwkac",
+      "videoTitle": "Manuel - CELICA (Official Music Video)",
+      "channel": "Manuel"
+    },
+    {
+      "rank": 3,
+      "artist": "Mariah Carey",
+      "title": "All I Want For Christmas Is You",
+      "videoId": "yXQViqx6GMY",
+      "videoTitle": "Mariah Carey - All I Want For Christmas Is You (Official Video)",
+      "channel": "Mariah Carey"
+    },
+    {
+      "rank": 4,
+      "artist": "KKevin feat. VINI",
+      "title": "Hot TopiCC",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Visualizer van"
+    },
+    {
+      "rank": 5,
+      "artist": "Brenda Lee",
+      "title": "Rockin' Around The Christmas Tree",
+      "videoId": "TFsZy9t-qDc",
+      "videoTitle": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video)",
+      "channel": "Brenda Lee"
+    },
+    {
+      "rank": 6,
+      "artist": "Sia",
+      "title": "Snowman",
+      "videoId": "gset79KMmt0",
+      "videoTitle": "Sia - Snowman [Official Video]",
+      "channel": "Sia"
+    },
+    {
+      "rank": 7,
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "videoId": "ZnDmmiiFSUU",
+      "videoTitle": "Bobby Helms - Jingle Bell Rock (Official Video)",
+      "channel": "Christmas Music"
+    },
+    {
+      "rank": 8,
+      "artist": "Marics Peti feat. KKevin, DZSINDZSER",
+      "title": "CIA",
+      "videoId": "sSil4sFFfbs",
+      "videoTitle": "Marics Peti - CIA feat. KKevin, DZSINDZSER (Official Music Video)",
+      "channel": "Marics Peti "
+    },
+    {
+      "rank": 9,
+      "artist": "Moriones",
+      "title": "SOHA NE FÉLJ",
+      "videoId": "lLdltTxfPzM",
+      "videoTitle": "Moriones - SOHA NE FÉLJ (OFFICIAL MUSIC VIDEO)",
+      "channel": "Moriones"
+    },
+    {
+      "rank": 10,
+      "artist": "Kelly Clarkson",
+      "title": "Underneath The Tree",
+      "videoId": "EM2Fnp_qnE8",
+      "videoTitle": "Kelly Clarkson - Underneath the Tree (Official Video)",
+      "channel": "Kelly Clarkson"
+    },
+    {
+      "rank": 11,
+      "artist": "DESH x Young Fly",
+      "title": "SUV 2",
+      "videoId": "A1GnaBOXj7Q",
+      "videoTitle": "DESH X YOUNG FLY - SUV 2 (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 12,
+      "artist": "Michael Bublé",
+      "title": "It's Beginning To Look A Lot Like Christmas",
+      "videoId": "0bhsXykXxfg",
+      "videoTitle": "Michael Bublé - It's Beginning to Look a Lot Like Christmas (Official Music Video)",
+      "channel": "Michael Bublé"
+    },
+    {
+      "rank": 13,
+      "artist": "Dean Martin",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "videoId": "Rnil5LyK_B0",
+      "videoTitle": "Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Official Video)",
+      "channel": "Dean Martin"
+    },
+    {
+      "rank": 14,
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
+      "videoId": "nlR0MkrRklg",
+      "videoTitle": "Ariana Grande - Santa Tell Me (Official Video)",
+      "channel": "Ariana Grande"
+    },
+    {
+      "rank": 15,
+      "artist": "Michael Bublé",
+      "title": "Holly Jolly Christmas",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Audio/Lyric Video (élő TV-fellépés van)"
+    },
+    {
+      "rank": 16,
+      "artist": "Andy Williams",
+      "title": "It's The Most Wonderful Time Of The Year",
+      "videoId": "cbZTfrhcamA",
+      "videoTitle": "Andy Williams - It's the Most Wonderful Time of the Year (Official Music Video)",
+      "channel": "Andy Williams"
+    },
+    {
+      "rank": 17,
+      "artist": "DESH x Young Fly",
+      "title": "Kiskece",
+      "videoId": "oRDKjfTihjE",
+      "videoTitle": "DESH X YOUNG FLY - KISKECE (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 18,
+      "artist": "KKevin x Bruno x VINI",
+      "title": "PRNSTR",
+      "videoId": "79nY7g8O3SY",
+      "videoTitle": "KKEVIN x BRUNO x VINI - PRNSTR (Official Music Video)",
+      "channel": "KKevin"
+    },
+    {
+      "rank": 19,
+      "artist": "José Feliciano",
+      "title": "Feliz Navidad",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Audio van"
+    },
+    {
+      "rank": 20,
+      "artist": "Shakin' Stevens",
+      "title": "Merry Christmas Everyone",
+      "videoId": "N-PyWfVkjZc",
+      "videoTitle": "Shakin' Stevens - Merry Christmas Everyone (Snow is Falling) (Official 4K Video)",
+      "channel": "OFFICIAL SHAKIN' STEVENS"
+    },
+    {
+      "rank": 21,
+      "artist": "KKevin x L.L. Junior",
+      "title": "Elég jó",
+      "videoId": "lvSNIKK6r_M",
+      "videoTitle": "KKevin x L.L. Junior - Elég jó (Official Music Video)",
+      "channel": "KKevin"
+    },
+    {
+      "rank": 22,
+      "artist": "Beton.Hofi x Hundred Sins",
+      "title": "HELLO HELLO",
+      "videoId": "O2v_xg4qsuw",
+      "videoTitle": "BETON.HOFI x HUNDRED SINS - HELLO HELLO",
+      "channel": "BETON.HOFI"
+    },
+    {
+      "rank": 23,
+      "artist": "DESH x Young Fly x Azahriah",
+      "title": "Karácsonyi dal",
+      "videoId": "PZUG7JEbQNU",
+      "videoTitle": "DESH X YOUNG FLY X AZAHRIAH - KARÁCSONYI DAL (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 24,
+      "artist": "The Ronettes",
+      "title": "Sleigh Ride",
+      "videoId": "DkXIJe8CaIc",
+      "videoTitle": "The Ronettes - Sleigh Ride (Official Music Video)",
+      "channel": "The Ronettes"
+    },
+    {
+      "rank": 25,
+      "artist": "Mehringer",
+      "title": "FÉLTÉGLÁK",
+      "videoId": "Dh-ALwzWI5Y",
+      "videoTitle": "Mehringer - FÉLTÉGLÁK",
+      "channel": "Mehringer"
+    },
+    {
+      "rank": 26,
+      "artist": "VINI x Nagy Bogi",
+      "title": "NEXT N GO",
+      "videoId": "NLhi0he4_iI",
+      "videoTitle": "VINI X NAGY BOGI - NEXT N GO (Official Music Video)",
+      "channel": "VINI"
+    },
+    {
+      "rank": 27,
+      "artist": "Beton.Hofi x Beatrick x millair",
+      "title": "SZALAD EL",
+      "videoId": "IQeRwaQ-iWI",
+      "videoTitle": "BETON.HOFI x BEATRICK x millair - SZALAD EL",
+      "channel": "BETON.HOFI"
+    },
+    {
+      "rank": 28,
+      "artist": "Szilver x Bruno",
+      "title": "KABARÉ",
+      "videoId": "Hmn2hrNlOco",
+      "videoTitle": "SZILVER X BRUNO - KABARÉ",
+      "channel": "Szilver"
+    },
+    {
+      "rank": 29,
+      "artist": "Ed Sheeran & Elton John",
+      "title": "Merry Christmas",
+      "videoId": "Q_yuO8UNGmY",
+      "videoTitle": "Ed Sheeran & Elton John - Merry Christmas [Official Video]",
+      "channel": "Ed Sheeran"
+    },
+    {
+      "rank": 30,
+      "artist": "Marics Peti",
+      "title": "Csak Téged",
+      "videoId": "7G5H1CRoGWc",
+      "videoTitle": "Marics Peti - Csak Téged (Official Music Video)",
+      "channel": "Marics Peti "
+    },
+    {
+      "rank": 31,
+      "artist": "Justin Bieber",
+      "title": "Mistletoe",
+      "videoId": "LUjn3RpkcKY",
+      "videoTitle": "Justin Bieber - Mistletoe (Official Music Video)",
+      "channel": "Justin Bieber"
+    },
+    {
+      "rank": 32,
+      "artist": "DESH x Young Fly x Azahriah",
+      "title": "TIP TIP",
+      "videoId": "TBpYCZ-COrY",
+      "videoTitle": "DESH X YOUNG FLY X AZAHRIAH - TIP TIP (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 33,
+      "artist": "Szilver",
+      "title": "BOMBA",
+      "videoId": "O2w-h_Sfsxs",
+      "videoTitle": "SZILVER - BOMBA",
+      "channel": "Szilver"
+    },
+    {
+      "rank": 34,
+      "artist": "John Lennon & Yoko Ono",
+      "title": "Happy Xmas (War Is Over)",
+      "videoId": "yN4Uu0OlmTg",
+      "videoTitle": "HAPPY XMAS (WAR IS OVER). (Ultimate Mix, 2020) John & Yoko Plastic Ono Band + Harlem Community Choir",
+      "channel": "johnlennon"
+    },
+    {
+      "rank": 35,
+      "artist": "Justice feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard",
+      "title": "Flower In A Hurricane",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "hivatalos csatornán csak borítós audiofeltöltés"
+    },
+    {
+      "rank": 36,
+      "artist": "T. Danny",
+      "title": "Padka",
+      "videoId": "9y_Qf_0inKk",
+      "videoTitle": "T. Danny - Padka (Official Music Video)",
+      "channel": "T. Danny"
+    },
+    {
+      "rank": 37,
+      "artist": "T. Danny feat. Bruno",
+      "title": "Tíz Lány",
+      "videoId": "aftaU2mpwfc",
+      "videoTitle": "T. Danny - Tíz Lány feat. Bruno (Official Music Video)",
+      "channel": "T. Danny"
+    },
+    {
+      "rank": 38,
+      "artist": "John Williams",
+      "title": "Carol Of The Bells",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Audio/Lyric Video van"
+    },
+    {
+      "rank": 39,
+      "artist": "Nat King Cole",
+      "title": "The Christmas Song (Merry Christmas To You)",
+      "videoId": "wKhRnZZ0cJI",
+      "videoTitle": "Nat King Cole - The Christmas Song (Merry Christmas To You)",
+      "channel": "Nat King Cole"
+    },
+    {
+      "rank": 40,
+      "artist": "Darlene Love",
+      "title": "Christmas (Baby Please Come Home)",
+      "videoId": "vf4ZXBzbAio",
+      "videoTitle": "Darlene Love - Christmas (Baby Please Come Home) (Official Music Video)",
+      "channel": "Darlene Love"
+    }
+  ],
+  "dance": [
+    {
+      "rank": 1,
+      "artist": "HUGEL, Imael Angel, Ultra Naté",
+      "title": "Movin' To The Sun",
+      "videoId": "bJ7yyX4Qic4",
+      "videoTitle": "ULTRA NATÉ - Movin’ To The Sun (Performance Clip)",
+      "channel": "Ultra Naté"
+    },
+    {
+      "rank": 2,
+      "artist": "ATB x Topic x A7S",
+      "title": "Your Love (9PM)",
+      "videoId": "9hbu9toStfc",
+      "videoTitle": "ATB, Topic, A7S - Your Love (9PM) (Official Music Video)",
+      "channel": "ATB"
+    },
+    {
+      "rank": 3,
+      "artist": "Bebe Rexha & Faithless",
+      "title": "New Religion",
+      "videoId": "366CV87TguE",
+      "videoTitle": "Bebe Rexha & Faithless - New Religion (Official Visual)",
+      "channel": "Bebe Rexha",
+      "note": "Official Visual (nem teljes klip, de hivatalos mozgóképes visual)"
+    },
+    {
+      "rank": 4,
+      "artist": "Bad Bunny",
+      "title": "NUEVAYoL",
+      "videoId": "KU5V5WZVcVE",
+      "videoTitle": "BAD BUNNY - NUEVAYoL (Video Oficial) | DeBÍ TiRAR MáS FOToS",
+      "channel": "Bad Bunny"
+    },
+    {
+      "rank": 5,
+      "artist": "ANOTR feat. 54 Ultra",
+      "title": "Talk To You",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Lyric Video/audio van"
+    },
+    {
+      "rank": 6,
+      "artist": "DÁNIELFY feat. Parno Graszt",
+      "title": "Boldog igazán",
+      "videoId": "B3VLhkFL0no",
+      "videoTitle": "Dánielfy x Parno Graszt - Boldog igazán",
+      "channel": "DÁNIELFY"
+    },
+    {
+      "rank": 7,
+      "artist": "Alok & Ava Max",
+      "title": "Car Keys (Ayla)",
+      "videoId": "ah8W-mx_Q-g",
+      "videoTitle": "Alok & Ava Max – Car Keys (Ayla) Official Video",
+      "channel": "Alok"
+    },
+    {
+      "rank": 8,
+      "artist": "Alex Kenji",
+      "title": "Bambole",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak audio (Topic/kiadói borítós feltöltés)"
+    },
+    {
+      "rank": 9,
+      "artist": "Adam Port, Stryv",
+      "title": "Move",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Visualizer (Camila-verzió) és Official Audio (extended)"
+    },
+    {
+      "rank": 10,
+      "artist": "HUGEL, SOLTO (FR)",
+      "title": "Jamaican (Bam Bam)",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak audio (kiadói borítós feltöltés)"
+    },
+    {
+      "rank": 11,
+      "artist": "Ricchi e Poveri",
+      "title": "Sarà perché ti amo",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "MAHASZ-link nem elérhető; hivatalos csatornán csak audio és 1983-as TV-fellépés"
+    },
+    {
+      "rank": 12,
+      "artist": "Ava Max",
+      "title": "Maybe You're The Problem",
+      "videoId": "ijS_orLb6VU",
+      "videoTitle": "Ava Max - Maybe You’re The Problem (Official Video)",
+      "channel": "Ava Max"
+    },
+    {
+      "rank": 13,
+      "artist": "Bruno Mars",
+      "title": "I Just Might",
+      "videoId": "mrV8kK5t0V8",
+      "videoTitle": "Bruno Mars - I Just Might [Official Music Video]",
+      "channel": "Bruno Mars"
+    },
+    {
+      "rank": 14,
+      "artist": "Gordo x Reinier Zonneveld",
+      "title": "Loco Loco",
+      "videoId": "38szcJnMjcY",
+      "videoTitle": "GORDO x Reinier Zonneveld - Loco Loco (Official Music Video)",
+      "channel": "GORDO"
+    },
+    {
+      "rank": 15,
+      "artist": "DESH x Young Fly x Azahriah",
+      "title": "PANNONIA",
+      "videoId": "jtcpb5Zml3g",
+      "videoTitle": "DESH X YOUNG FLY X AZAHRIAH - PANNONIA (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 16,
+      "artist": "Akcent x SERA x Misha Miller",
+      "title": "Don't Leave (Kylie)",
+      "videoId": "VBk2aXb1uY8",
+      "videoTitle": "Akcent x SERA x Misha Miller - Don't Leave (Kylie) | Official Video",
+      "channel": "AKCENT"
+    },
+    {
+      "rank": 17,
+      "artist": "DESH x Young Fly",
+      "title": "Kiskece",
+      "videoId": "oRDKjfTihjE",
+      "videoTitle": "DESH X YOUNG FLY - KISKECE (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 18,
+      "artist": "AN21 & HIISAK feat. Able Faces",
+      "title": "Alright",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak audio/borítós feltöltés"
+    },
+    {
+      "rank": 19,
+      "artist": "Shakira x Burna Boy",
+      "title": "Dai Dai",
+      "videoId": "fcnDmrtj6Sk",
+      "videoTitle": "Shakira, Burna Boy - Dai Dai (Official Video)",
+      "channel": "Shakira"
+    },
+    {
+      "rank": 20,
+      "artist": "Ava Max",
+      "title": "One Of Us",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Visualizer/Audio van"
+    },
+    {
+      "rank": 21,
+      "artist": "Calvin Harris feat. Clementine Douglas",
+      "title": "Blessings",
+      "videoId": "JEmbyx8NLxA",
+      "videoTitle": "Calvin Harris, Clementine Douglas - Blessings (Official Video)",
+      "channel": "Calvin Harris"
+    },
+    {
+      "rank": 22,
+      "artist": "Eelke Kleijn",
+      "title": "Transmission",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Visualizer van (a Joris Voorn-remixhez van klip, az más verzió)"
+    },
+    {
+      "rank": 23,
+      "artist": "Acraze feat. Cherish",
+      "title": "Do It To It",
+      "videoId": "cBSYJqv0Fjc",
+      "videoTitle": "ACRAZE - Do It To It (feat. Cherish) (Official Video)",
+      "channel": "ACRAZE"
+    },
+    {
+      "rank": 24,
+      "artist": "HUGEL, David Guetta, French Montana & Aidan Martin",
+      "title": "Shine",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak audio/borítós kiadói feltöltés (élő fellépés van)"
+    },
+    {
+      "rank": 25,
+      "artist": "FISHER & Jennifer Lopez",
+      "title": "Waiting For Tonight",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Lyric Video/visual van"
+    },
+    {
+      "rank": 26,
+      "artist": "Azahriah",
+      "title": "introvertált dal",
+      "videoId": "L99hpL5rLrs",
+      "videoTitle": "Azahriah - introvertált dal",
+      "channel": "Azahriah"
+    },
+    {
+      "rank": 27,
+      "artist": "Jonas Blue & Malive",
+      "title": "Edge Of Desire",
+      "videoId": "Y1HUL-TALoE",
+      "videoTitle": "Jonas Blue - Edge of Desire",
+      "channel": "Jonas Blue"
+    },
+    {
+      "rank": 28,
+      "artist": "Jaden Bojsen & David Guetta",
+      "title": "Let's Go",
+      "videoId": null,
+      "videoTitle": null,
+      "skip": true,
+      "note": "csak Official Visualizer/Audio van"
+    },
+    {
+      "rank": 29,
+      "artist": "CYRIL, maryjo",
+      "title": "Still Into You",
+      "videoId": "MGGQJhh6-6g",
+      "videoTitle": "CYRIL, maryjo - Still Into You (Official Music Video)",
+      "channel": "CYRIL"
+    },
+    {
+      "rank": 30,
+      "artist": "DESH x Young Fly",
+      "title": "SUV 2",
+      "videoId": "A1GnaBOXj7Q",
+      "videoTitle": "DESH X YOUNG FLY - SUV 2 (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 31,
+      "artist": "Bebe Rexha & David Guetta",
+      "title": "One In A Million",
+      "videoId": "-zQwHAaj4ZI",
+      "videoTitle": "Bebe Rexha & David Guetta - One in a Million (Official Music Video)",
+      "channel": "Bebe Rexha"
+    },
+    {
+      "rank": 32,
+      "artist": "Dua Lipa",
+      "title": "Training Season",
+      "videoId": "ZjBZ8MUnB0E",
+      "videoTitle": "Dua Lipa - Training Season (Official Music Video)",
+      "channel": "Dua Lipa"
+    },
+    {
+      "rank": 33,
+      "artist": "CYRIL",
+      "title": "Stumblin' In",
+      "videoId": "57VMB1IzLKY",
+      "videoTitle": "CYRIL - Stumblin' In (Official Music Video)",
+      "channel": "CYRIL"
+    },
+    {
+      "rank": 34,
+      "artist": "Nagy Bogi x DESH",
+      "title": "Jól leszek újra",
+      "videoId": "ugTuUirpaSo",
+      "videoTitle": "Nagy Bogi x DESH - Jól leszek újra (Hűtlen Délibáb)",
+      "channel": "Nagy Bogi"
+    },
+    {
+      "rank": 35,
+      "artist": "Jaxomy x Agatino Romero x Raffaella Carrà",
+      "title": "Pedro",
+      "videoId": "HxL19VWL9TM",
+      "videoTitle": "Jaxomy x Agatino Romero x Raffaella Carrà – Pedro (Official Video)",
+      "channel": "Jaxomy"
+    },
+    {
+      "rank": 36,
+      "artist": "Hurts x Purple Disco Machine",
+      "title": "Wonderful Life '25",
+      "videoId": "jPM5ZtG4Gd0",
+      "videoTitle": "Hurts, Purple Disco Machine - Wonderful Life '25 (Official Video)",
+      "channel": "Hurts"
+    },
+    {
+      "rank": 37,
+      "artist": "David Guetta & OneRepublic",
+      "title": "I Don't Wanna Wait",
+      "videoId": "dSDbwfXX5_I",
+      "videoTitle": "David Guetta & OneRepublic - I Don't Wanna Wait (Official Video)",
+      "channel": "David Guetta"
+    },
+    {
+      "rank": 38,
+      "artist": "DESH x Young Fly",
+      "title": "OHMAMMA",
+      "videoId": "eOoIFc1sDeo",
+      "videoTitle": "DESH X YOUNG FLY - OHMAMMA (Official Music Video)",
+      "channel": "DESH"
+    },
+    {
+      "rank": 39,
+      "artist": "Alan Walker x Dash Berlin x Vikkstar",
+      "title": "Better Off (Alone, Pt. III)",
+      "videoId": "ouEl3qTLc0M",
+      "videoTitle": "Alan Walker, Dash Berlin & Vikkstar - Better Off (Alone, Pt. III) - Official Music Video",
+      "channel": "Alan Walker"
+    },
+    {
+      "rank": 40,
+      "artist": "Dua Lipa",
+      "title": "Dance The Night",
+      "videoId": "OiC1rgCPmUQ",
+      "videoTitle": "Dua Lipa - Dance The Night (From Barbie The Album) [Official Music Video]",
+      "channel": "Dua Lipa"
+    }
+  ]
+}
