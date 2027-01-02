@@ -1,14 +1,16 @@
 {
+  "wishUrl": "https://muse.ai/s/top-tv-kivansagmusor-hxz6xvxnxp2zxynx0/-HrQPKcA2FM-uD4OKVAr_ZVkWJBhnnBQeHkd3-HeIcg",
   "wishes": [
     {
+      "approvedAt": "2027-01-01T22:55:03Z",
+      "audioUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/wishes/1.mp3",
+      "expiresAt": "2027-01-02T01:55:03Z",
       "from": "Kis pista",
-      "to": "Marcsinak",
       "message": "Vigyázz magadra",
       "song": "Tóth Tünde bármi",
+      "to": "Marcsinak",
       "videoId": "ZxfmsnE7Vv8",
-      "videoTitle": "Tóth Tünde - S.O.S Szerelem (Official Music Video)",
-      "audioUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/wishes/1.mp3"
+      "videoTitle": "Tóth Tünde - S.O.S Szerelem (Official Music Video)"
     }
-  ],
-  "wishUrl": "https://muse.ai/s/top-tv-kivansagmusor-hxz6xvxnxp2zxynx0/-HrQPKcA2FM-uD4OKVAr_ZVkWJBhnnBQeHkd3-HeIcg"
+  ]
 }
