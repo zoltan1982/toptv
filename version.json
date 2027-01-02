@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.2.6",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Kivansag QR a fo csatorna klipjei alatt."
+  "notes": "Kivansagmusor uj rend: jovahagyastol 3 oraig aktiv, orankent legfeljebb egyszer, tobb kivansag egymas utan; ritka QR-banner, QR a fokepernyon.",
+  "versionCode": 29,
+  "versionName": "1.2.7"
 }
