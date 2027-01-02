@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Kivansagmusor uj rend: jovahagyastol 3 oraig aktiv, orankent legfeljebb egyszer, tobb kivansag egymas utan; ritka QR-banner, QR a fokepernyon.",
-  "versionCode": 29,
-  "versionName": "1.2.7"
+  "notes": "Hibajavitas tabletre: csatornainditas akkor is elindul, ha csak az egyik YouTube-lejatszo kesz; tableten nincs kenyszeritett orientaciovaltas inditaskor, ami visszadobott a fokepernyore. Kivansagmusor rendje valtozatlan (3 ora, orankent egyszer, FIFO).",
+  "versionCode": 30,
+  "versionName": "1.2.8"
 }
