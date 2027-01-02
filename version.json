@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.8",
+  "versionCode": 30,
+  "versionName": "1.2.9",
   "apkUrl": "https://raw.githubusercontent.com/zoltan1982/toptv/main/app/TOP-TV.apk",
-  "notes": "Musorvezeto szoveg es logo nelkul."
+  "notes": "Kivansagblokk 15 percenkent."
 }
